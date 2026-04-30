@@ -1,0 +1,23 @@
+venv/
+__pycache__/
+*.pyc
+gemma-3-4b-it/
+outputs/
+checkpoint/
+*.ckpt
+*.bin
+*.safetensors
+
+# 모델
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# 데이터
+*.jsonl
+data/
+datasets/
+
+# 로그
+logs/
